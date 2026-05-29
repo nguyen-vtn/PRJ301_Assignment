@@ -36,6 +36,12 @@
                         My Children / View Menu
                     </a>
                 </p>
+
+                <p>
+                    <a class="logout-link" href="${pageContext.request.contextPath}/parent/meal-history">
+                        View Child Meal History
+                    </a>
+                </p>
                 
                 <a class="logout-link" href="${pageContext.request.contextPath}/logout">Logout</a>
             </div>

@@ -61,6 +61,12 @@
                     </a>
                 </p>
 
+                <p>
+                    <a class="logout-link" href="${pageContext.request.contextPath}/manager/ingredient-imports">
+                        Manage Ingredient Imports
+                    </a>
+                </p>
+
                 <a class="logout-link" href="${pageContext.request.contextPath}/logout">Logout</a>
             </div>
         </div>

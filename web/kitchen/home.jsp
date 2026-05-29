@@ -36,6 +36,24 @@
                         View Notifications
                     </a>
                 </p>
+
+                <p>
+                    <a class="logout-link" href="${pageContext.request.contextPath}/kitchen/meal-count">
+                        View Meal Count
+                    </a>
+                </p>
+
+                <p>
+                    <a class="logout-link" href="${pageContext.request.contextPath}/kitchen/ingredient-needs">
+                        View Ingredient Needs
+                    </a>
+                </p>
+
+                <p>
+                    <a class="logout-link" href="${pageContext.request.contextPath}/kitchen/ingredient-usages">
+                        Manage Ingredient Usages
+                    </a>
+                </p>
                 <a class="logout-link" href="${pageContext.request.contextPath}/logout">Logout</a>
             </div>
         </div>
