@@ -42,7 +42,13 @@
                         View Child Meal History
                     </a>
                 </p>
-                
+
+                <p>
+                    <a class="logout-link" href="${pageContext.request.contextPath}/parent/ingredient-imports">
+                        View Ingredient Import Transparency
+                    </a>
+                </p>
+
                 <a class="logout-link" href="${pageContext.request.contextPath}/logout">Logout</a>
             </div>
         </div>

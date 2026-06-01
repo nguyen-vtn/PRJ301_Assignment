@@ -23,7 +23,7 @@
     </head>
     <body>
         <div class="header">
-            <h2>Parent Dashboard</h2>
+            <h2>Manager Dashboard</h2>
         </div>
 
         <div class="container">
